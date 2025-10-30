@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessibilité et médias</title>
+</head>
+<body>
+    
+    
+    <header>
+        <h1>Accessibilité et médias</h1>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main id="main">
+        <section>
+            <h2>Image illustrative</h2>
+            
+            <figure>
+                <img src="img/logo.png" alt="Logo du site" width="300" height="200">
+                <figcaption>Ceci est le logo de notre site web</figcaption>
+            </figure>
+        </section>
+        
+        <section>
+            <h2>Extrait audio</h2>
+            <!-- Audio avec alternative textuelle -->
+            <audio controls>
+                
+            </audio>
+            <p>Audio non disponible</p>
+        </section>
+        
+        <section>
+            <h2>Éléments interactifs</h2>
+            
+            <form>
+                <fieldset>
+                    <legend>Informations personnelles</legend>
+                    
+                    <label for="nom">Nom:</label>
+                    <input type="text" id="nom" name="nom" required tabindex="1">
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required tabindex="2">
+                    
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" tabindex="3"></textarea>
+                    
+                    <button type="submit" tabindex="4">Envoyer</button>
+                </fieldset>
+            </form>
+        </section>
+        <a href="#main" class="skip-link">Aller au contenu</a>
+
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 - Tous droits réservés</p>
+    </footer>
+</body>
+</html>
